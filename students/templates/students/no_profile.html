@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Error</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh; background-color: #f4f4f4; }
+        .error-container { background-color: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); text-align: center; }
+        h2 { color: #dc3545; }
+        p { color: #555; margin-top: 15px; }
+        a { color: #007bff; text-decoration: none; margin-top: 20px; display: inline-block; padding: 10px 15px; border: 1px solid #007bff; border-radius: 4px; }
+        a:hover { background-color: #007bff; color: white; }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <h2>Error: Profile Not Found</h2>
+        <p>{{ message }}</p>
+        <p>Please ensure your account is correctly set up with a student profile.</p>
+        <a href="{% url 'logout' %}">Go to Login</a>
+    </div>
+</body>
+</html>

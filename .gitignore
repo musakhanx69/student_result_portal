@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+bin/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Django
+*.log
+*.pot
+*.mo
+local_settings.py
+media/
+
+# Database files
+# For PostgreSQL, you don't typically have a database file to ignore,
+# but it's good practice to list local/sensitive files.
+*.sqlite3
